@@ -1,0 +1,33 @@
+<main class="page">
+  <header class="header">
+    <div>
+      <div class="kicker">Demo</div>
+      <h1>Reservas con Generative UI (A2UI + Angular)</h1>
+      <p class="sub">
+        UI generativa por protocolo: el backend envía mensajes A2UI (v0.9) por streaming y el cliente los renderiza con
+        un catálogo controlado.
+      </p>
+    </div>
+  </header>
+
+  <section class="surface">
+    <div class="status">
+      <span class="dot" [class.ok]="connected()"> </span>
+      <span>{{ connected() ? 'Conectado' : 'Conectando…' }}</span>
+      <span class="sep">·</span>
+      <span>Mensajes: {{ messageCount() }}</span>
+    </div>
+
+    @if (surfaceReady()) {
+      <a2ui-v09-surface [surfaceId]="'main'"></a2ui-v09-surface>
+    } @else {
+      <div class="skeleton">Cargando interfaz…</div>
+    }
+  </section>
+
+  <footer class="footer">
+    <p>
+      Consejo: abre la consola para ver las acciones reenviadas a <code>/api/a2ui/action</code>.
+    </p>
+  </footer>
+</main>

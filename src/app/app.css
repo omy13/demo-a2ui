@@ -1,0 +1,101 @@
+/* App layout (keep lightweight for screenshots) */
+
+.page {
+  min-height: 100%;
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+}
+
+.header {
+  padding: 24px 20px 12px;
+  max-width: 980px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.kicker {
+  display: inline-block;
+  padding: 4px 10px;
+  border-radius: 999px;
+  background: rgba(120, 92, 255, 0.18);
+  border: 1px solid rgba(120, 92, 255, 0.35);
+  color: #cfd4ff;
+  font-size: 12px;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+h1 {
+  margin: 0 0 10px;
+  font-size: 28px;
+  line-height: 1.15;
+}
+
+.sub {
+  margin: 0;
+  opacity: 0.85;
+  max-width: 80ch;
+}
+
+.surface {
+  padding: 12px 20px 24px;
+  max-width: 980px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 13px;
+  opacity: 0.85;
+  margin-bottom: 12px;
+}
+
+.dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 999px;
+  background: rgba(255, 255, 255, 0.25);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+}
+
+.dot.ok {
+  background: rgba(52, 211, 153, 0.9);
+  border-color: rgba(52, 211, 153, 0.9);
+}
+
+.sep {
+  opacity: 0.6;
+}
+
+.skeleton {
+  opacity: 0.5;
+  font-size: 14px;
+  padding: 8px 0;
+}
+
+.footer {
+  padding: 14px 20px 22px;
+  max-width: 980px;
+  margin: 0 auto;
+  width: 100%;
+  opacity: 0.8;
+  font-size: 13px;
+}
+
+/* A2UI basic catalog look tweaks (optional) */
+:root {
+  --a2ui-font-family-title: inherit;
+  --a2ui-text-color-text: #e9eefc;
+  --a2ui-card-background: rgba(255, 255, 255, 0.06);
+  --a2ui-card-border: 1px solid rgba(255, 255, 255, 0.10);
+  --a2ui-button-background: rgba(120, 92, 255, 0.9);
+  --a2ui-button-border-radius: 12px;
+  --a2ui-textfield-border-radius: 10px;
+  --a2ui-textfield-border: 1px solid rgba(255, 255, 255, 0.15);
+  --a2ui-color-input: rgba(255, 255, 255, 0.08);
+  --a2ui-color-on-input: #e9eefc;
+}
